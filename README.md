@@ -1,64 +1,52 @@
-<p align="center"><strong>QAV</strong></p>
+<a href="assets/qav-film-20261203.mp4"><img src="assets/qav-hero-20261203.png" width="100%" alt="qav. Measure the line. Straighten what's yours. Beside the headline, Qav's menu bar panel reads Slow: the line from This Mac to the internet has a loop at the provider; latency 18 ms without a download, 240 ms during one; Fix now turns on Calls first."></a>
 
-<h1 align="center">Measure the line.<br>Straighten what's yours.</h1>
+<p align="center"><b>A Mac menu bar app that reads your whole connection as one line,<br>fixes the parts this Mac can fix, and checks every fix on and off.</b></p>
 
-<p align="center">A Mac menu bar app that reads your whole connection as one line, fixes the parts this Mac can fix, and checks every fix on and off.</p>
+<p align="center"><a href="assets/qav-film-20261203.mp4">▶ Watch the 21-second film</a> · <a href="assets/qav-film-20261203-9x16.mp4">Vertical cut</a> · <a href="assets/qav-poster-20261203.png">Poster</a> · <a href="#development-status">Development status</a></p>
 
-<p align="center"><a href="#one-line-from-this-mac-to-the-web">See how it works</a> · <a href="#development-status">Development status</a></p>
+<p align="center"><img src="assets/qav-teaser-20261203.gif" width="100%" alt="Six seconds of the film: Qav's own line, with a loop at the provider, unties and lights from end to end."></p>
 
-<p align="center"><a href="assets/qav-promo-20261114.mp4"><img src="assets/qav-promo-20261114.gif" alt="Qav film: in the dark, the app's own opening straightens a tangled cord with its amber lamp until one loop is left. The menu bar panel reads Slow, with the loop at the provider. Fixing: sending calls first; the loop unties and the whole line lights. Fixed: 240 to 24 ms. The Fixes table shows what was kept and what turned itself off, and the cap row says what is not this Mac's to fix. It ends on qav. with its lamp: Qav means line." width="100%"></a></p>
+## See where it bends
 
-<p align="center"><sub>Every picture in the film is drawn by Qav itself from its newest code (10 November 2026), with the app's built-in sample data; the figures are sample readings, not a measurement of a real line.</sub><br><a href="assets/qav-promo-20261114.mp4">Watch the full film</a> · <a href="assets/qav-promo-20261114-poster.png">Still frame</a> · <a href="assets/qav-promo-20261114-manifest.json">Capture details</a></p>
+<img src="assets/qav-feature-1-20261203.png" width="100%" alt="See where it bends. Qav's living line with a loop between router and provider, above the five stations This Mac, Wi-Fi, Router, Provider, Internet.">
 
-## One line, from this Mac to the web
+Qav reads the connection as one line, **this Mac → Wi-Fi → router → provider → VPN → the web**, and shows where it bends. The verdict is one word and a lamp: *Fine.* *Slow.* *Fixed.*
 
-**This Mac → Wi-Fi → router → provider → VPN → internet**
+## Fix what's yours
 
-Qav reads the connection as one line and shows where it bends. A bend is a loop in shadow; a handled stretch runs straight and lit. The verdict is one word and a lamp: *Fine.* *Slow.* *Fixed.*
+<img src="assets/qav-feature-2-20261203.png" width="100%" alt="Fix what's yours. Qav's Fixes panel: Speed limit, keeps downloads just under the cap; Calls first, sends calls before downloads; DNS repair, finds addresses that don't answer; Pause AirDrop, stops Wi-Fi from jumping.">
 
-<p align="center">
-  <img src="assets/qav-panel-slow-20261114.png" width="300" alt="Qav's menu bar panel: Slow. Studio Wi-Fi. The line from This Mac to the internet with a loop at the provider. At Provider, latency 240 ms: 18 ms without a download, 240 ms during one. Downloads line up ahead of your calls, so calls wait. Fix now turns on Calls first; you can undo it any time." />
-  &nbsp;&nbsp;
-  <img src="assets/qav-panel-fixed-20261114.png" width="300" alt="Qav's menu bar panel after the fix: Fixed. The whole line lit. Downloads no longer hold up your calls. 240 to 24 ms. Undo, See results." />
-</p>
+| Fix | What it does | Its limit |
+|---|---|---|
+| **Speed limit** | Holds this Mac's traffic just under the plan's cap, so the queue stays short and on this Mac. | Only this Mac's traffic; it can't go above the cap. |
+| **Calls first** | Keeps the queue short and gives calls and video a small lane of their own. | A short queue plus a lane, not per-connection fair queueing. |
+| **DNS repair** | Sends only the names your network misroutes to another resolver. | Everything else is untouched. |
+| **Pause AirDrop** | Pauses the radio that makes Wi-Fi hop channels. | AirDrop, Sidecar and Universal Control pause too. |
+| **Use iPhone data** | Sends this Mac's traffic over a USB iPhone, up to a daily limit. | Uses the iPhone plan's data. |
 
-<p align="center"><sub>The menu bar panel before and after one fix, drawn by the app with its sample data.</sub></p>
+Each fix can be undone in one click.
 
-## Straighten what's yours
+## Keep only what helps
 
-Qav fixes only what is on this Mac, and each fix can be undone:
+<img src="assets/qav-feature-3-20261203.png" width="100%" alt="Keep only what helps. Qav's results report: lag under load over 24 hours drops when the fixes turn on at 14:05. In the Fixes table, Speed limit and Calls first are Kept, DNS repair made no difference and is Turned off, Pause AirDrop is still Checking.">
 
-| Fix | What it does |
-|---|---|
-| **Speed limit** | Holds this Mac's traffic just under the plan's cap, so the queue stays short and on this Mac. |
-| **Calls first** | Keeps the queue short and gives calls and video a small lane of their own. |
-| **DNS repair** | Sends only the names your network misroutes to another resolver. |
-| **Pause AirDrop** | Pauses the radio that makes Wi-Fi hop channels while it is on. |
-| **Use iPhone data** | Sends this Mac's traffic over a USB iPhone, up to a daily limit. |
-
-## Every fix is checked, on and off
-
-**Proof** measures each fix off and on, on your Mac. A fix that does not help turns itself off, and Qav says so.
-
-<p align="center"><img src="assets/qav-fixes-20261114.png" width="100%" alt="Qav's Fixes window: five ways Qav fixes what's on this Mac, each checked on and off. Speed limit, packet loss 8 to 0.6 percent, kept, it helps here. Calls first, lag under load 410 to 160 ms, kept. DNS repair, misrouted names 3 to 0, off. Pause AirDrop, slowest Wi-Fi replies 31 to 29 ms, turned off here: it didn't help; Qav tries it again 30 Oct. Use iPhone data needs an iPhone sharing its connection."></p>
-
-<p align="center"><sub>The Fixes window, drawn by the app with its sample data.</sub></p>
+**Proof** pauses each fix for a moment, measures both ways on your Mac, and turns off a fix that makes no difference on your line.
 
 ## Be honest about the rest
 
-What Qav measures but cannot fix, such as a plan's cap or loss inside the provider's network, is listed plainly. Qav does not make a plan faster than it is; it removes what wastes the speed you already have.
+What Qav measures but cannot fix, such as a plan's cap or loss inside the provider's network, is listed plainly as *beyond reach*. Qav doesn't make a plan faster than it is; it removes what wastes the speed you already have.
 
 ## Development status
 
-Qav is in development. A public download is not available here, and its implementation and local connection records remain private.
+Qav is in development. There is no public download here, and its source and local connection records stay private.
 
 <details>
-<summary>About the film and the screens</summary>
+<summary>About the film and the pictures</summary>
 
-The film and the screens on this page were rendered on 14 November 2026 by Qav's own snapshot mode and its own line renderer, built from its newest code (10 November 2026), using the sample data the app ships for design checks. The film adds only the dark ground, its lines and the amber rings. No real connection was measured for this page.
+Every product picture on this page was drawn by Qav itself from its newest code (commit of 28 November 2026): its snapshot mode for the panels and windows, and its own Metal line renderer stepped at 30 frames a second for the film. They use the sample data the app ships for design checks, so the figures are sample readings, not a measurement of a real line. The film adds the dark ground, the type, a cursor, amber rings and camera moves; its sound is synthesized for this film. Rendered 3 December 2026.
 
 </details>
 
 ---
 
-[More projects by Hyunjun Kim](https://github.com/EricEremos) · [Get in touch](https://www.linkedin.com/in/ericmos/)
+[More projects by Hyunjun (Eric) Kim](https://github.com/EricEremos) · [Portfolio](https://eric-kim.pages.dev/) · [LinkedIn](https://www.linkedin.com/in/ericmos/)

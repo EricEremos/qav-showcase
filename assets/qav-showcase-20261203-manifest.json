@@ -1,0 +1,54 @@
+{
+ "edition": "2026-12-03 showcase, built from Qav's newest code (commit e28d55f, 28 Nov 2026)",
+ "source_pictures": "Qav snapshot mode (--snapshot) and its own Metal line renderer stepped at 30 fps; app sample data, not a measured connection",
+ "film": {
+  "duration_s": 21.0,
+  "formats": [
+   "1920x1080",
+   "1080x1920"
+  ],
+  "fps": 30,
+  "engine": "HyperFrames 0.8.105 + GSAP 3.14.2",
+  "sound": "synthesized for this film, -15.5 LUFS integrated",
+  "qa": "code-video qa_video.py: 21 pass, 0 fail, both formats"
+ },
+ "stills": {
+  "poster": "1080x1350",
+  "hero": "1280x640",
+  "features": "1600x900"
+ },
+ "files": {
+  "qav-feature-1-20261203.png": {
+   "bytes": 320912,
+   "sha256": "b543f521fb866f74bdda8b18e2db33efd07c825194d5d85367d81936e84f0e9c"
+  },
+  "qav-feature-2-20261203.png": {
+   "bytes": 485724,
+   "sha256": "a7f98c65dc0c597abff27b490500a03015154d3473f09b7a1d907e3edacd02f8"
+  },
+  "qav-feature-3-20261203.png": {
+   "bytes": 282279,
+   "sha256": "c038321b369e975424dcbcb93047fa247e55bc96f3f04af2415df85c31e2200c"
+  },
+  "qav-film-20261203-9x16.mp4": {
+   "bytes": 6102398,
+   "sha256": "3b028e93f77fab71d275516f1b4846248de6e0dbc2a5e67770cff0f0ff454b36"
+  },
+  "qav-film-20261203.mp4": {
+   "bytes": 4805670,
+   "sha256": "d5c41ad864a5d622fb6a0f1d2055787a57ba38b7bbc06557c50a7433b159d86d"
+  },
+  "qav-hero-20261203.png": {
+   "bytes": 251235,
+   "sha256": "4d40cb409865ffec520d64ebd264d39a4fd0092b3c70bf23acf002ee2033520d"
+  },
+  "qav-poster-20261203.png": {
+   "bytes": 434200,
+   "sha256": "83e88b62baf70ec9c3bfa3d65ee1d1a266b4e655e7a65c38bc94a416555907c7"
+  },
+  "qav-teaser-20261203.gif": {
+   "bytes": 2078452,
+   "sha256": "129e122330edddccb30b6411089abd14eaa19e8e2fe5bd05cf77941f1c7ce347"
+  }
+ }
+}
