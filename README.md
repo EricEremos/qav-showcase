@@ -2,7 +2,7 @@
 
 <p align="center"><b>A Mac menu bar app that reads your whole connection as one line,<br>fixes the parts this Mac can fix, and checks every fix on and off.</b></p>
 
-<p align="center"><a href="assets/qav-film-20261203.mp4">▶ Watch the 21-second film</a> · <a href="assets/qav-film-20261203-9x16.mp4">Vertical cut</a> · <a href="assets/qav-poster-20261203.png">Poster</a> · <a href="#development-status">Development status</a></p>
+<p align="center"><a href="assets/qav-film-20261203.mp4">▶ Watch the 21-second film</a> · <a href="assets/qav-film-20261203-9x16.mp4">Vertical cut</a> · <a href="assets/qav-poster-20261203.png">Poster</a> · <a href="#availability">Availability</a></p>
 
 <p align="center"><img src="assets/qav-teaser-20261203.gif" width="100%" alt="Six seconds of the film: Qav's own line, with a loop at the provider, unties and lights from end to end."></p>
 
@@ -36,14 +36,14 @@ Each fix can be undone in one click.
 
 What Qav measures but cannot fix, such as a plan's cap or loss inside the provider's network, is listed plainly as *beyond reach*. Qav doesn't make a plan faster than it is; it removes what wastes the speed you already have.
 
-## Development status
+## Availability
 
-Qav is in development. There is no public download here, and its source and local connection records stay private.
+Qav is in development. There is no public download yet.
 
 <details>
 <summary>About the film and the pictures</summary>
 
-Every product picture on this page was drawn by Qav itself from its newest code (commit of 28 November 2026): its snapshot mode for the panels and windows, and its own Metal line renderer stepped at 30 frames a second for the film. They use the sample data the app ships for design checks, so the figures are sample readings, not a measurement of a real line. The film adds the dark ground, the type, a cursor, amber rings and camera moves; its sound is synthesized for this film. Rendered 3 December 2026.
+Every product picture on this page was drawn by Qav itself from its newest version (28 November 2026), using the sample data the app ships with, so the figures are sample readings, not a measurement of a real line. The film adds the dark ground, the type, a cursor, amber rings and camera moves; its sound is synthesized for this film. Rendered 3 December 2026.
 
 </details>
 
